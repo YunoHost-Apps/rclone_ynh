@@ -7,7 +7,7 @@ name = "Rclone"
 description.en = "Web UI for Rclone"
 description.fr = "Interface utilisateur Web pour Rclone"
 
-version = "1.75.2~ynh1"
+version = "1.76.1~ynh1"
 
 maintainers = []
 
@@ -47,14 +47,14 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    amd64.url = "https://github.com/rclone/rclone/releases/download/v1.75.2/rclone-v1.75.2-linux-amd64.zip"
-    amd64.sha256 = "349ac8fba6ff65d6247043f1750cdcb518ec5d500ef91463a10d37c0ccdf3702"
-    arm64.url = "https://github.com/rclone/rclone/releases/download/v1.75.2/rclone-v1.75.2-linux-arm64.zip"
-    arm64.sha256 = "7e1e8d69654941b7b7df84ee74c5f7fb09cce7d5496947fb7bf16b55ff427d10"
-    armhf.url = "https://github.com/rclone/rclone/releases/download/v1.75.2/rclone-v1.75.2-linux-arm.zip"
-    armhf.sha256 = "184ca0903eede5f627ed10f5b19c5e087273493285572e289e1561db496fbc98"
-    i386.url = "https://github.com/rclone/rclone/releases/download/v1.75.2/rclone-v1.75.2-linux-386.zip"
-    i386.sha256 = "e7b5274ebb558b4588733bd119a992fb48d77534b4804fc9f7538c87550f3a1d"
+    amd64.url = "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-amd64.zip"
+    amd64.sha256 = "76e009a1d5d9325eeec3f9e0f6140c48f7b06a8cc66cec4d8ce8f1024ffa6c31"
+    arm64.url = "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm64.zip"
+    arm64.sha256 = "3eef4b7ed3f71f9d8c37ab63939caafb35f61441819bb91c53b4ce5c1181c698"
+    armhf.url = "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm.zip"
+    armhf.sha256 = "ddb2e46c2c69b53ee7dc055da6a460e0e7c5b44eca47183ef638a672699f896a"
+    i386.url = "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-386.zip"
+    i386.sha256 = "a0fce142e66a6f380e1dfde7810d0ab37e8f5bc0399897491f4f208c555969c7"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.amd64 = ".*-linux-amd64.zip"
