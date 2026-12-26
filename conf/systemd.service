@@ -1,14 +1,32 @@
 [Unit]
 Description=Rclone: WebGUI
+After=network.target
 
 [Service]
 Type=simple
 User=__APP__
 Group=__APP__
 WorkingDirectory=__INSTALL_DIR__/
-ExecStart=__INSTALL_DIR__/rclone rcd --rc-web-gui --rc-addr 127.0.0.1:__PORT__ --rc-no-auth --rc-web-gui-update --rc-web-gui-no-open-browser
+
+ExecStart=__INSTALL_DIR__/rclone gui \
+    --addr 127.0.0.1:__PORT__ \
+    --rc-addr 127.0.0.1:__PORT_RC__ \
+    --rc-allow-host __DOMAIN__ \
+    --rc-allow-origin https://__DOMAIN__ \
+    --rc-user-from-header Ynh-User \
+    --rc-serve \
+    --rc-job-expire-duration 15m \
+    --no-open-browser
+
 RestartSec=2s
 Restart=always
+
+# Hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=__DATA_DIR__
 
 [Install]
 WantedBy=multi-user.target
