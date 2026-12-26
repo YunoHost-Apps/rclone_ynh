@@ -9,10 +9,10 @@ Group=__APP__
 WorkingDirectory=__INSTALL_DIR__/
 
 ExecStart=__INSTALL_DIR__/rclone gui \
-    --rc-addr 127.0.0.1:__PORT__ \
+    --addr 127.0.0.1:__PORT__ \
+    --rc-addr 127.0.0.1:__PORT_RC__ \
     --rc-allow-host __DOMAIN__ \
     --rc-allow-origin https://__DOMAIN__ \
-    --rc-baseurl __PATH__ \
     --rc-user-from-header Ynh-User \
     --rc-serve \
     --rc-job-expire-duration 15m \
