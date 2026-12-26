@@ -73,4 +73,5 @@ ram.runtime = "50M"
     main.auth_header = false
 
     [resources.ports]
-     main.default = 5572
+    main.default = 5572
+    rc.default = 5500
