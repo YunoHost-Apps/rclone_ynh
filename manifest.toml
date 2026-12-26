@@ -70,7 +70,13 @@ ram.runtime = "50M"
 
     [resources.permissions]
     main.url = "/"
-
+    main.auth_header = false
+    rc.url = "/rc"
+    rc.allowed = "visitors"
+    rc.auth_header = false
+    rc.show_tile = false
+    rc.protected = true
+        
     [resources.ports]
     main.default = 5572
     rc.default = 5500
